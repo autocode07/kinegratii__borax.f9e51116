@@ -648,15 +648,7 @@ class Formatter:
         return self._fmt.format(**values)
 
     def resolve(self, obj, field):
-        try:
-            func = getattr(self, 'get_' + field)
-            return func(obj)
-        except AttributeError:
-            attr = getattr(obj, field)
-            if callable(attr):
-                return attr()
-            else:
-                return attr
+        pass
 
     # Custom values
 
