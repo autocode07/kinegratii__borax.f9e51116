@@ -364,7 +364,7 @@ class TextUtils:
         return TextUtils.STEMS[offset % 10] + TextUtils.BRANCHES[offset % 12]
 
 
-class LunarDate(EncoderMixin):
+class LunarDate():
     fields = [f_year, f_month, f_day, f_leap]
 
     def __init__(self, year: int, month: int, day: int, leap: Leap = False):
